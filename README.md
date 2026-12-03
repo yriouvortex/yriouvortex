@@ -38,4 +38,5 @@ I work on the measurement stations deployed along rivers. They record water leve
 
 <p align="center">
   <a href="https://vortex-io.fr"><img src="https://img.shields.io/badge/vortex--io.fr-DBE64C?style=for-the-badge&logoColor=113B54&labelColor=113B54&label=Website" alt="Website: vortex-io.fr"></a>
+  <a href="https://www.linkedin.com/in/yannick-riou-1b5ab7186/"><img src="https://img.shields.io/badge/Yannick_Riou-DBE64C?style=for-the-badge&logo=linkedin&logoColor=DBE64C&labelColor=113B54&label=LinkedIn" alt="LinkedIn: Yannick Riou"></a>
 </p>
