@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Yannick Riou, System Engineer at vorteX-io</title>
+  <desc id="d">Banner showing a river measurement station above moving water and a water level curve.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1200" height="320" rx="18"/></clipPath>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#BBD1FF" opacity="0.18"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="sceneMask"><rect x="620" y="0" width="580" height="320" fill="url(#fade)"/></mask>
+  </defs>
+  <g clip-path="url(#card)" font-family="'Funnel Display','Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <rect width="1200" height="320" fill="#113B54"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+
+    <!-- Text -->
+    <rect x="64" y="54" width="44" height="6" rx="3" fill="#DBE64C"/>
+    <text x="64" y="124" font-size="62" font-weight="700" fill="#FFFFFF" letter-spacing="-1">Yannick Riou</text>
+    <text x="64" y="168" font-size="26" font-weight="600" fill="#DBE64C">System Engineer at vorteX-io</text>
+    <text x="64" y="204" font-size="19" fill="#BBD1FF" font-family="Mulish,'Segoe UI',system-ui,sans-serif">Embedded systems for river measurement stations</text>
+    <text x="64" y="234" font-size="16" fill="#FFFFFF" opacity="0.75" font-family="Mulish,'Segoe UI',system-ui,sans-serif">Toulouse, France</text>
+
+    <g>
+      <!-- Water level curve -->
+      <text x="752" y="48" font-size="12" fill="#BBD1FF" opacity="0.8" font-family="Mulish,'Segoe UI',system-ui,sans-serif" letter-spacing="1.5">WATER LEVEL</text>
+      <line x1="750" y1="104" x2="950" y2="104" stroke="#BBD1FF" stroke-opacity="0.2" stroke-dasharray="3 5"/>
+      <polyline points="750,108 770,104 790,106 810,98 830,84 850,66 870,60 890,70 910,84 930,92 950,96" fill="none" stroke="#DBE64C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="260" stroke-dashoffset="260">
+        <animate attributeName="stroke-dashoffset" values="260;0;0;260" keyTimes="0;0.45;0.85;1" dur="7s" repeatCount="indefinite"/>
+      </polyline>
+
+      <!-- Station: pole, arm, housing, solar panel -->
+      <rect x="1060" y="70" width="8" height="240" rx="2" fill="#FFFFFF" opacity="0.9"/>
+      <rect x="990" y="70" width="78" height="8" rx="2" fill="#FFFFFF" opacity="0.9"/>
+      <polygon points="985,58 1035,58 1043,44 993,44" fill="#DBE64C"/>
+      <rect x="988" y="78" width="46" height="36" rx="7" fill="#BBD1FF"/>
+      <circle cx="1011" cy="96" r="5" fill="#113B54"/>
+      <circle cx="1011" cy="96" r="2" fill="#DBE64C">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Measurement beam -->
+      <line x1="1011" y1="116" x2="1011" y2="266" stroke="#DBE64C" stroke-width="2.5" stroke-dasharray="6 8">
+        <animate attributeName="stroke-dashoffset" values="0;-28" dur="0.9s" repeatCount="indefinite"/>
+      </line>
+      <ellipse cx="1011" cy="274" rx="4" ry="1.5" fill="none" stroke="#DBE64C" stroke-width="2">
+        <animate attributeName="rx" values="4;46" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="1.5;8" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0" dur="1.8s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Water -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="7s" repeatCount="indefinite"/>
+        <path d="M-160 272 q20.0 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 L1360 340 L-160 340 Z" fill="#BBD1FF" opacity="0.45">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="-80 0" dur="5s" repeatCount="indefinite"/>
+        </path>
+        <path d="M-160 282 q20.0 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 L1360 340 L-160 340 Z" fill="#E2F4DF" opacity="0.95">
+          <animateTransform attributeName="transform" type="translate" from="-80 0" to="0 0" dur="3.5s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+  </g>
+</svg>
